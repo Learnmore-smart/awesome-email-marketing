@@ -50,4 +50,12 @@ Related: [Open Source Tools](./open-source-tools).
 - [Sendy](https://sendy.co) - is a self hosted email newsletter application that lets you send trackable emails via Amazon Simple Email Service (SES)
 - [Xem](https://xem.email/) - Open-source email marketing with newsletters, templates, audience lists, and visual automations; supports custom SMTP and managed sending through Amazon SES.
 
+## Open-source email sending APIs & servers
+
+- [Postal](https://github.com/postalserver/postal) - Open-source mail delivery platform (MIT). Own SMTP servers, HTTP API, webhooks, and IP pools. Full self-hosted inbound + outbound.
+- [Plunk](https://github.com/useplunk/plunk) - Open-source email platform (AGPL-3.0) for transactional email, campaigns, and workflows. Self-host or use hosted; sends via Amazon SES. REST API + SMTP.
+- [useSend](https://github.com/unsend-dev/unsend) - Open-source sending infrastructure (AGPL-3.0) on Amazon SES. Transactional API, SMTP relay, dashboard, webhooks, and campaigns.
+- [opensend.cc](https://github.com/kamalpanara/opensend) - Self-hosted Resend-compatible email API (Apache-2.0). REST API + SMTP; uses AWS SES or any SMTP relay.
+- [e2a](https://github.com/tokencanopy/e2a) - Open-source email API for applications and AI agents (Apache-2.0). Two-way inboxes, inbound SMTP, webhooks, and MCP support.
+
 Browse with tags on [Explore → self-hosted](/explore?tag=self-hosted) or [esp](/explore?tag=esp).
